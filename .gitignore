@@ -1,5 +1,4 @@
-__pychache__/
-*.__pychache__venv/
-.env
-app.db
-.pytest_cache/
+backend/__pychache__/
+backend/venv/
+backend/.env
+backend/*.db
